@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration Form</title>
+  <style>
+  	body {
+  	 background-color: lightblue;
+}
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+    	width: 100%;
+    	padding: 0.8rem;
+    	border: 1px solid #ccc;
+    	border-radius: 4px;
+    	font-size: 1rem;
+    }
+    .btnn {
+    	border: 1px solid green;
+    	background-color: rgb(21, 171, 216);
+      border-radius: 8px;
+      font-weight: 800;
+      padding: 7px 25px;
+      box-shadow: 0 0 15px rgb(0, 255, 229);
+      margin: 5px;
+    }
+  vault {
+    	margin-bottom: 15px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      display: inline-block;
+
+    }
+    .vault {
+    	width: 50%;
+    	padding: 10px 40px 10px 15px;
+    	border: 3px solid #10dada;
+    	border-radius: 12px;
+    	font-size: 16px;
+      box-shadow: 0 0 10px #10dada;
+    }
+    .sform {
+      border: 3px solid rgb(55, 152, 231);
+    	background-color: rgb(27, 127, 185);
+    	border-radius: 15px;
+    	text-align: center;
+      padding: 2px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+	<main>
+  <h1 style="font-size:50px;
+  						color; black;
+  						font-style:italic;">Welcome to the Student Registration Portal</h1>
+  <p style="">Register below to enroll in our programs. Please fill out all required fields accurately. Your information will be kept secure and used only for admission purposes.
+</p>
+<h4>Join us today and start your educational journey!**</h4>
+<div class="sform">
+  <h3>Student Registration Form</h3>
+</div>
+<form>
+<label for="f_name">First Name:</label>
+<input type="text" id="f_name" name="first_name" placeholder="input your first name" required>
+<br>
+<label for="m_name">Middle name:</label>
+<input type="text" id="m_name" name="middle name" placeholder="input your middle name" optional>
+<br>
+<label for="l_name">last name:</label>
+<input type="text" id=l_name" name="last name" placeholder="input your last name"required>
+<br>
+<label for="email">email:</label>
+<input type="text" id="email" placeholder="input your email"required>
+<br>
+<label for="tel">tel:</label>
+<input type="tel" id="tel"placeholder="input your tel" required>
+<br>
+<label for="date">date:</label>
+<input type="date" id="date" placeholder="input your Date of birth"required>
+<br>
+<label for="file">file:</label>
+<input type="file" id="file" placeholder="upload your file like photos"required>
+<br>
+<div class"vault">
+  <label for="course">Course:</label>
+  <select id="course" name="course" required>
+  <option value"">-- select a course --</option>
+  <option value"CYB">Cyber Security</option>
+  <option value"CS">Computer Science
+  <option value"DS">Data Science</option>
+  <option value"AI">Artificial Intelligence</option>
+  <option value"WD">Web Development</option>
+</div>
+<br>
+<label>Gender: <span style="color: red;">*</span></label>
+<input type="radio" id="male" name="gender" value="male" required>
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+
+<input type="radio" id="other" name="gender" value="other">
+<label for="other">Other</label>
+<br>
+<label>Skills/Interests: (Select all that apply)</label>
+<input type="checkbox" id="programming" name="skills[]" value="programming">
+<label for="programming">Programming</label>
+
+<input type="checkbox" id="design" name="skills[]" value="design">
+<label for="design">Graphic Design</label>
+<input type="checkbox" id="other" name="skills[]" value="other">
+<label for="other">Other</label>
+<br>
+<button class="btnn" type="submit">Submit Registration</button>
+</option>
+</select>
+</main>
+</body>
+
+</html>
